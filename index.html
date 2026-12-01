@@ -239,6 +239,31 @@ body.modal-open{overflow:hidden}
   .path-item .info-line{font-size:10px;letter-spacing:-.04em;gap:5px}
   .path-item .info-line .ui-icon{flex-basis:13px;width:13px;height:13px}
 }
+
+/* Gallery: only the two supplied videos, presented as a horizontal reel */
+.gallery-video-strip{display:flex;gap:18px;overflow-x:auto;overflow-y:hidden;padding:4px 2px 18px;margin-top:32px;scroll-snap-type:x mandatory;scrollbar-width:thin;scrollbar-color:#a58b70 #292824}
+.gallery-video-strip .gallery-video{position:relative;display:block;flex:0 0 min(560px,72vw);aspect-ratio:16/9;min-height:0;overflow:hidden;scroll-snap-align:start;background:#24231f;border:0}
+.gallery-video-strip .gallery-cover-video{display:block;width:100%;height:100%;object-fit:cover;background:#24231f}
+.gallery-video-strip .video-caption,.gallery-video-strip .video-play{pointer-events:none}
+@media(max-width:760px){.gallery-video-strip{gap:12px;margin-top:22px;padding-bottom:14px}.gallery-video-strip .gallery-video{flex-basis:86vw;aspect-ratio:16/10}}
+/* Align education values with the date value column */
+#path .path-item>span:last-child{width:52%;margin-inline-start:auto;justify-content:flex-start;text-align:right}
+#path .path-item .info-line{display:flex;align-items:center}
+@media(max-width:760px){#path .path-item>span:last-child{width:auto;flex:1;margin-inline-start:0}#path .path-item .info-line{white-space:normal;line-height:1.8}}
+/* Mobile hero: clear text zone above a distinct portrait zone */
+@media(max-width:760px){
+.hero{min-height:820px;height:100svh;max-height:940px;align-items:flex-start}
+.hero-copy{width:100%;padding:clamp(92px,12vh,116px) 0 0;margin:0;text-align:right;position:relative;z-index:3}
+.hero .eyebrow{font-size:10px;margin-bottom:8px}
+.hero h1{font-size:clamp(48px,12vw,64px);line-height:1.05;margin:0 0 10px;max-width:100%}
+.hero .role{font-size:13px;line-height:1.7;margin:0 0 7px}
+.hero-desc{font-size:12px;line-height:1.8;max-width:100%;margin:0}
+.hero-actions{margin-top:14px;gap:9px}
+.hero-btn{min-height:43px;padding:0 12px;font-size:11px}
+.hero-img{left:50%;right:auto;bottom:0;top:auto;transform:translateX(-50%);width:100%;height:51%;max-width:620px;object-fit:contain;object-position:center bottom;opacity:1;mask-image:linear-gradient(to bottom,transparent 0%,rgba(0,0,0,.2) 8%,#000 24%,#000 100%);z-index:1}
+.hero:after{z-index:2;background:linear-gradient(to bottom,#11110f 0%,#11110f 36%,rgba(17,17,15,.94) 42%,rgba(17,17,15,.28) 54%,rgba(17,17,15,.06) 72%,rgba(17,17,15,.28) 100%)}
+}
+@media(max-width:420px){.hero{min-height:800px}.hero-copy{padding-top:92px}.hero h1{font-size:clamp(46px,11.8vw,56px)}.hero-desc{font-size:11px;max-width:100%}.hero-img{height:48%;width:108%;max-width:none}.hero-actions{gap:7px}.hero-btn{font-size:10px;padding:0 10px}}
 </style>
 </head>
 <body>
@@ -263,15 +288,12 @@ body.modal-open{overflow:hidden}
 <section class="section sports" id="sports"><div class="wrap"><div class="kicker">۰۳ / انضباط، قدرت، استمرار</div><h2 class="heading reveal">بدن، ابزار بیان است.</h2><div class="numbers"><div class="number reveal"><strong>۱۰</strong><span>سال کشتی آزاد</span></div><div class="number reveal"><strong>۷</strong><span>سال بدنسازی</span></div><div class="number reveal"><strong>۳</strong><span>سال کیوکوشین</span></div><div class="number reveal"><strong>۳</strong><span>سال مربیگری بدنسازی</span></div></div></div></section>
 <section class="section light" id="skills"><div class="wrap"><div class="kicker">۰۴ / مهارت در حرکت</div><h2 class="heading reveal">آمادگی برای لحظه‌های دشوار.</h2><div class="skills-grid"><div class="skill reveal"><i class="ui-icon"><svg><use href="#i-motor"/></svg></i>موتورسیکلت‌سواری حرفه‌ای</div><div class="skill reveal"><i class="ui-icon"><svg><use href="#i-car"/></svg></i>رانندگی حرفه‌ای خودرو</div><div class="skill reveal"><i class="ui-icon"><svg><use href="#i-dumbbell"/></svg></i>توانایی‌های بدنی مرتبط با اجرای صحنه‌های اکشن</div><div class="skill reveal"><i class="ui-icon"><svg><use href="#i-video"/></svg></i>ایده‌پردازی، کارگردانی و ضبط ویدئوهای شخصی</div></div></div></section>
 <section class="section light" id="path" style="padding-top:0"><div class="wrap path"><div><div class="kicker">۰۵ / مسیر من</div><h2 class="heading reveal">ریشه‌ها و مسیر یادگیری</h2></div><div class="path-list reveal"><div class="path-item"><span>تاریخ تولد</span><span>۱ خرداد ۱۳۷۷</span></div><div class="path-item"><span>تحصیلات</span><span class="info-line"><i class="ui-icon"><svg><use href="#i-graduation"/></svg></i>کاردانی تربیت بدنی – دانشگاه آزاد، اسلامشهر</span></div><div class="path-item"><span>تحصیلات</span><span class="info-line"><i class="ui-icon"><svg><use href="#i-graduation"/></svg></i>دانشجوی مهندسی عمران – دانشگاه آزاد، تهران جنوب</span></div><div class="path-item"><span>زبان‌ها</span><span class="info-line"><i class="ui-icon"><svg><use href="#i-globe"/></svg></i>فارسی، انگلیسی، ترکی آذری و کردی</span></div></div></div></section>
-<section class="section" id="gallery"><div class="wrap"><div class="kicker">۰۶ / لحظه‌ها و قاب‌ها</div><h2 class="heading reveal">روایت در تصویر ادامه دارد.</h2><p class="gallery-note">مجموعه‌ای از قاب‌های نمونه برای نمایش فضای هنری، اجرا و پشت‌صحنه.</p><div class="gallery-grid">
-<figure class="gallery-card gallery-tall reveal"><img src="https://images.unsplash.com/photo-1508700115892-45ecd05ae2ad?auto=format&fit=crop&w=1100&q=85" alt="نمونه اجرای هنری روی صحنه" loading="lazy"><figcaption><span>۰۱ / اجرا</span><strong>حضور روی صحنه</strong></figcaption></figure>
-<figure class="gallery-card reveal"><img src="https://images.unsplash.com/photo-1503095396549-807759245b35?auto=format&fit=crop&w=900&q=85" alt="نمونه نورپردازی و تولید فیلم" loading="lazy"><figcaption><span>۰۲ / تصویر</span><strong>روایت سینمایی</strong></figcaption></figure>
-<figure class="gallery-card reveal"><img src="https://images.unsplash.com/photo-1485846234645-a62644f84728?auto=format&fit=crop&w=900&q=85" alt="نمونه تجهیزات تصویربرداری" loading="lazy"><figcaption><span>۰۳ / پشت صحنه</span><strong>از زاویه دوربین</strong></figcaption></figure>
+<section class="section" id="gallery"><div class="wrap"><div class="kicker">۰۶ / لحظه‌ها و قاب‌ها</div><h2 class="heading reveal">روایت در تصویر ادامه دارد.</h2><p class="gallery-note">ویدئوهای منتخب</p><div class="gallery-grid gallery-video-strip">
 <button class="gallery-video gallery-video-trigger reveal" type="button" data-video="https://cdn.imgurl.ir/uploads/j500735_.mp4" aria-label="پخش ویدئو اول">
-<img src="https://images.unsplash.com/photo-1489599849927-2ee91c7c6a9a?auto=format&fit=crop&w=1000&q=85" alt="" loading="lazy"><span class="video-play" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="m9 6 10 6-10 6z"/></svg></span><span class="video-caption"><span>۰۴ / ویدئو</span><strong>نمایش ویدئو</strong></span>
+<video class="gallery-cover-video" src="https://cdn.imgurl.ir/uploads/j500735_.mp4" muted autoplay loop playsinline preload="metadata"></video><span class="video-play" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="m9 6 10 6-10 6z"/></svg></span><span class="video-caption"><span>۰۱ / ویدئو</span><strong>مشاهده ویدئو</strong></span>
 </button>
 <button class="gallery-video gallery-video-trigger reveal" type="button" data-video="https://cdn.imgurl.ir/uploads/e090237_.mp4" aria-label="پخش ویدئو دوم">
-<img src="https://images.unsplash.com/photo-1485846234645-a62644f84728?auto=format&fit=crop&w=1000&q=85" alt="" loading="lazy"><span class="video-play" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="m9 6 10 6-10 6z"/></svg></span><span class="video-caption"><span>۰۵ / ویدئو</span><strong>نمایش ویدئو</strong></span>
+<video class="gallery-cover-video" src="https://cdn.imgurl.ir/uploads/e090237_.mp4" muted autoplay loop playsinline preload="metadata"></video><span class="video-play" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="m9 6 10 6-10 6z"/></svg></span><span class="video-caption"><span>۰۲ / ویدئو</span><strong>مشاهده ویدئو</strong></span>
 </button>
 </div></div></section>
 <section class="contact" id="contact"><div class="wrap"><div class="kicker">۰۷ / ارتباط و همکاری</div><h2 class="reveal">برای خلق یک تجربه متفاوت،<br>آماده همکاری هستم.</h2><p>برای همکاری در پروژه‌های سینمایی، تلویزیونی، تئاتر و اجراهای اکشن با من در ارتباط باشید.</p><div class="contact-links"><a class="contact-primary" href="tel:+989198737527">تماس با من <span aria-hidden="true">↗</span></a><a href="https://instagram.com/mostafa.jahani.1" target="_blank" rel="noopener"><span class="info-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><path d="M17.5 6.5h.01"/></svg></span>اینستاگرام: @mostafa.jahani.1 ↗</a></div></div></section>
