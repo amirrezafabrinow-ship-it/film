@@ -123,6 +123,66 @@ body.modal-open{overflow:hidden}
 .contact h2{font-size:clamp(27px,7.5vw,38px);line-height:1.75;margin-bottom:22px}
 .contact-primary{min-width:100%;padding:14px 22px}
 }
+
+/* Mobile hero: portrait as a legible, full-section background */
+@media(max-width:760px){
+  .hero{
+    min-height:820px;
+    height:100svh;
+    max-height:980px;
+    align-items:flex-end;
+    isolation:isolate;
+    background:#11110f;
+  }
+  .hero-img{
+    position:absolute;
+    z-index:-1;
+    left:50%;
+    right:auto;
+    bottom:0;
+    transform:translateX(-50%);
+    width:100%;
+    height:100%;
+    max-width:620px;
+    object-fit:contain;
+    object-position:center bottom;
+    opacity:.92;
+    filter:drop-shadow(0 12px 35px #0009);
+    mask-image:linear-gradient(to bottom,transparent 0%,rgba(0,0,0,.28) 17%,#000 38%,#000 100%);
+  }
+  .hero:after{
+    z-index:0;
+    background:
+      linear-gradient(to bottom,
+        rgba(17,17,15,.78) 0%,
+        rgba(17,17,15,.45) 26%,
+        rgba(17,17,15,.30) 43%,
+        rgba(17,17,15,.78) 67%,
+        rgba(17,17,15,.90) 100%);
+  }
+  .hero .wrap{z-index:2;position:relative}
+  .hero-copy{
+    width:100%;
+    margin:0;
+    padding:0 0 max(9vh,64px);
+    text-align:right;
+    text-shadow:0 2px 18px rgba(0,0,0,.65);
+  }
+  .hero .eyebrow{margin-bottom:14px}
+  .hero h1{font-size:clamp(54px,14vw,82px);line-height:1.04;margin-bottom:16px}
+  .hero .role{font-size:14px;line-height:1.9;margin-bottom:12px;color:#fff}
+  .hero-desc{font-size:13px;line-height:1.95;color:#f0eee9;max-width:340px}
+  .hero-actions{position:relative;z-index:3;gap:10px;margin-top:20px}
+  .hero-btn{min-height:48px;padding:0 14px;font-size:12px;text-shadow:none}
+}
+@media(max-width:420px){
+  .hero{min-height:780px}
+  .hero-img{width:112%;height:100%;max-width:none;object-position:center bottom}
+  .hero-copy{padding-bottom:76px}
+  .hero h1{font-size:clamp(50px,13.5vw,66px)}
+  .hero-actions{gap:8px}
+  .hero-btn{padding:0 11px;gap:10px;font-size:11px}
+}
 </style>
 </head>
 <body>
@@ -145,7 +205,7 @@ body.modal-open{overflow:hidden}
 <section class="section light" id="about"><div class="wrap about-grid"><div class="about-mark about-name reveal"><span class="about-name-fa">مصطفی جهانی</span><span class="about-name-en">MOSTAFA JAHANI</span></div><div class="reveal"><div class="kicker">۰۱ / درباره من</div><h2 class="heading">حرکت، بخشی از روایت من است.</h2><p class="about-text">مصطفی جهانی، فعال در حوزه بازیگری، تئاتر و بدلکاری اکشن، با پیشینه ورزشی و علاقه‌مند به فعالیت در سینما، تلویزیون و هنرهای نمایشی. تجربه سال‌ها تمرین ورزشی، بخشی از نگاه من به حرکت، انضباط و اجرای صحنه‌های اکشن را شکل داده است.</p><div class="meta"><span><i class="ui-icon"><svg><use href="#i-calendar"/></svg></i>متولد ۱ خرداد ۱۳۷۷</span><span><i class="ui-icon"><svg><use href="#i-map"/></svg></i>ایران</span></div></div></div></section>
 <section class="section" id="works"><div class="wrap"><div class="kicker">۰۲ / بازیگری و تصویر</div><h2 class="heading reveal">در قاب تصویر</h2><div class="works"><article class="work reveal"><small>حوزه فعالیت / ۰۱</small><h3>بازیگری و تئاتر</h3></article><article class="work reveal"><small>حوزه فعالیت / ۰۲</small><h3>بدلکاری اکشن</h3></article><article class="work reveal"><small>مجموعه تلویزیونی</small><h3>الگریتم</h3></article><article class="work reveal"><small>در حال تصویربرداری</small><h3>داش آکول</h3></article></div></div></section>
 <section class="section sports" id="sports"><div class="wrap"><div class="kicker">۰۳ / انضباط، قدرت، استمرار</div><h2 class="heading reveal">بدن، ابزار بیان است.</h2><div class="numbers"><div class="number reveal"><strong>۱۰</strong><span>سال کشتی آزاد</span></div><div class="number reveal"><strong>۷</strong><span>سال بدنسازی</span></div><div class="number reveal"><strong>۳</strong><span>سال کیوکوشین</span></div><div class="number reveal"><strong>۳</strong><span>سال مربیگری بدنسازی</span></div></div></div></section>
-<section class="section light" id="skills"><div class="wrap"><div class="kicker">۰۴ / مهارت در حرکت</div><h2 class="heading reveal">آمادگی برای لحظه‌های دشوار.</h2><div class="skills-grid"><div class="skill reveal"><i class="ui-icon"><svg><use href="#i-motor"/></svg></i><span class="info-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="5" cy="17" r="3"/><circle cx="19" cy="17" r="3"/><path d="m5 17 5-8 4 8H5l5-8h5M14 6h3"/></svg></span>موتورسیکلت‌سواری حرفه‌ای</div><div class="skill reveal"><i class="ui-icon"><svg><use href="#i-car"/></svg></i><span class="info-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="m5 11 2-5h10l2 5M3 11h18l1 7H2z"/><circle cx="6" cy="18" r="1"/><circle cx="18" cy="18" r="1"/></svg></span>رانندگی حرفه‌ای خودرو</div><div class="skill reveal"><i class="ui-icon"><svg><use href="#i-dumbbell"/></svg></i><span class="info-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M8 21h8M12 17v4M7 4h10v5a5 5 0 0 1-10 0z"/><path d="M7 6H4v2a4 4 0 0 0 4 4M17 6h3v2a4 4 0 0 1-4 4"/></svg></span>توانایی‌های بدنی مرتبط با اجرای صحنه‌های اکشن</div><div class="skill reveal"><i class="ui-icon"><svg><use href="#i-video"/></svg></i><span class="info-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="6" y="2" width="12" height="20" rx="2"/><path d="M11 18h2"/></svg></span>ایده‌پردازی، کارگردانی و ضبط ویدئوهای شخصی</div></div></div></section>
+<section class="section light" id="skills"><div class="wrap"><div class="kicker">۰۴ / مهارت در حرکت</div><h2 class="heading reveal">آمادگی برای لحظه‌های دشوار.</h2><div class="skills-grid"><div class="skill reveal"><i class="ui-icon"><svg><use href="#i-motor"/></svg></i>موتورسیکلت‌سواری حرفه‌ای</div><div class="skill reveal"><i class="ui-icon"><svg><use href="#i-car"/></svg></i>رانندگی حرفه‌ای خودرو</div><div class="skill reveal"><i class="ui-icon"><svg><use href="#i-dumbbell"/></svg></i>توانایی‌های بدنی مرتبط با اجرای صحنه‌های اکشن</div><div class="skill reveal"><i class="ui-icon"><svg><use href="#i-video"/></svg></i>ایده‌پردازی، کارگردانی و ضبط ویدئوهای شخصی</div></div></div></section>
 <section class="section light" id="path" style="padding-top:0"><div class="wrap path"><div><div class="kicker">۰۵ / مسیر من</div><h2 class="heading reveal">ریشه‌ها و مسیر یادگیری</h2></div><div class="path-list reveal"><div class="path-item"><span>تاریخ تولد</span><span>۱ خرداد ۱۳۷۷</span></div><div class="path-item"><span>تحصیلات</span><span class="info-line"><i class="ui-icon"><svg><use href="#i-graduation"/></svg></i>کاردانی تربیت بدنی – دانشگاه آزاد اسلامی واحد اسلامشهر</span></div><div class="path-item"><span>تحصیلات</span><span class="info-line"><i class="ui-icon"><svg><use href="#i-graduation"/></svg></i>دانشجوی مهندسی عمران – دانشگاه آزاد اسلامی واحد تهران جنوب</span></div><div class="path-item"><span>زبان‌ها</span><span class="info-line"><i class="ui-icon"><svg><use href="#i-globe"/></svg></i>فارسی، انگلیسی، ترکی آذری و کردی</span></div></div></div></section>
 <section class="section" id="gallery"><div class="wrap"><div class="kicker">۰۶ / لحظه‌ها و قاب‌ها</div><h2 class="heading reveal">روایت در تصویر ادامه دارد.</h2><p class="gallery-note">مجموعه‌ای از قاب‌های نمونه برای نمایش فضای هنری، اجرا و پشت‌صحنه.</p><div class="gallery-grid">
 <figure class="gallery-card gallery-tall reveal"><img src="https://images.unsplash.com/photo-1508700115892-45ecd05ae2ad?auto=format&fit=crop&w=1100&q=85" alt="نمونه اجرای هنری روی صحنه" loading="lazy"><figcaption><span>۰۱ / اجرا</span><strong>حضور روی صحنه</strong></figcaption></figure>
