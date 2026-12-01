@@ -77,6 +77,28 @@
 .video-modal-actions button:hover,.video-modal-close:hover{background:#a58b70;color:#111}
 body.modal-open{overflow:hidden}
 @media(max-width:760px){.video-modal{padding:14px}.video-modal-panel{padding:8px}.video-modal video{max-height:72vh}.video-modal-close{top:-43px}}
+
+/* Hero layout: portrait on the left, copy and actions on the right */
+.hero{align-items:center}
+.hero .wrap{position:relative;z-index:2}
+.hero-img{left:3.5%;right:auto;bottom:0;width:46%;height:91%;object-fit:contain;object-position:center bottom;border-radius:0;opacity:1;filter:drop-shadow(0 20px 50px #0009);mask-image:linear-gradient(to bottom,#000 90%,transparent 100%)}
+.hero:after{background:linear-gradient(0deg,#11110f 0%,rgba(17,17,15,.08) 45%,rgba(17,17,15,.12) 100%),linear-gradient(90deg,rgba(0,0,0,.05),rgba(17,17,15,.7) 55%,#11110f 100%)}
+.hero-copy{width:49%;margin-left:0;margin-right:auto;padding:95px 0 0;text-align:right}
+.hero-actions{display:flex;align-items:center;gap:14px;flex-wrap:wrap;margin-top:32px}
+.hero-btn{min-height:50px;padding:0 23px;display:inline-flex;align-items:center;justify-content:center;gap:18px;font-size:13px;transition:background .25s,color .25s,border-color .25s,transform .25s}
+.hero-btn span{font-size:17px}
+.hero-btn-primary{background:var(--accent);border:1px solid var(--accent);color:#11110f}
+.hero-btn-primary:hover{background:#c0a789;border-color:#c0a789;transform:translateY(-2px)}
+.hero-btn-secondary{border:1px solid rgba(239,237,231,.45);color:var(--paper);background:rgba(17,17,15,.22)}
+.hero-btn-secondary:hover{border-color:var(--accent);color:var(--accent);transform:translateY(-2px)}
+@media(max-width:760px){
+.hero{align-items:flex-end}
+.hero-img{left:50%;right:auto;bottom:0;transform:translateX(-50%);width:92%;height:60%;object-fit:contain;object-position:center bottom;opacity:.62;mask-image:linear-gradient(to bottom,#000 76%,transparent 100%)}
+.hero:after{background:linear-gradient(0deg,#11110f 0%,rgba(17,17,15,.5) 48%,rgba(17,17,15,.12) 100%)}
+.hero-copy{width:100%;margin:0;padding:0 0 12vh;text-align:right}
+.hero-actions{gap:10px;margin-top:23px}
+.hero-btn{min-height:46px;padding:0 16px;font-size:12px}
+}
 </style>
 </head>
 <body>
@@ -95,7 +117,7 @@ body.modal-open{overflow:hidden}
 </svg>
 <header class="nav"><a class="brand" href="#home">م. جهانی <span class="accent">/</span> پرتفولیو</a><nav class="navlinks" id="navlinks"><a href="#home">خانه</a><a href="#about">درباره من</a><a href="#works">آثار</a><a href="#sports">توانایی‌ها</a><a href="#gallery">گالری</a><a href="#contact">ارتباط</a></nav><button class="menu" id="menu" aria-label="باز کردن منو">☰</button></header>
 <main>
-<section class="hero" id="home"><img class="hero-img" src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=1200&q=85" alt="تصویر نمونه هنرمند" fetchpriority="high"><div class="wrap"><div class="hero-copy"><div class="eyebrow">بازیگر / بدلکار اکشن / تئاتر</div><h1>مصطفی<br>جهانی</h1><p class="role">فراتر از یک نقش؛ روایتی از حرکت، جسارت و هنر.</p><p class="hero-desc">در مسیر بازیگری و هنرهای نمایشی، با تکیه بر تجربه ورزشی و علاقه به خلق لحظه‌های متفاوت.</p><a class="hero-cta" href="#about">داستان من <span>←</span></a></div></div><div class="scroll">برای کشف بیشتر اسکرول کنید ↓</div></section>
+<section class="hero" id="home"><img class="hero-img" src="./Seated%20Bearded%20Man%20in%20Black%20Coat.png" alt="مصطفی جهانی" fetchpriority="high"><div class="wrap"><div class="hero-copy"><div class="eyebrow">بازیگر / بدلکار اکشن / تئاتر</div><h1>مصطفی<br>جهانی</h1><p class="role">فراتر از یک نقش؛ روایتی از حرکت، جسارت و هنر.</p><p class="hero-desc">در مسیر بازیگری و هنرهای نمایشی، با تکیه بر تجربه ورزشی و علاقه به خلق لحظه‌های متفاوت.</p><div class="hero-actions"><a class="hero-btn hero-btn-primary" href="#contact">تماس با من <span aria-hidden="true">↗</span></a><a class="hero-btn hero-btn-secondary" href="#works">مشاهده نمونه‌کارها <span aria-hidden="true">←</span></a></div></div></div><div class="scroll">برای کشف بیشتر اسکرول کنید ↓</div></section>
 <section class="section light" id="about"><div class="wrap about-grid"><div class="about-mark reveal">م.ج</div><div class="reveal"><div class="kicker">۰۱ / درباره من</div><h2 class="heading">حرکت، بخشی از روایت من است.</h2><p class="about-text">مصطفی جهانی، فعال در حوزه بازیگری، تئاتر و بدلکاری اکشن، با پیشینه ورزشی و علاقه‌مند به فعالیت در سینما، تلویزیون و هنرهای نمایشی. تجربه سال‌ها تمرین ورزشی، بخشی از نگاه من به حرکت، انضباط و اجرای صحنه‌های اکشن را شکل داده است.</p><div class="meta"><span><i class="ui-icon"><svg><use href="#i-calendar"/></svg></i>متولد ۱ خرداد ۱۳۷۷</span><span><i class="ui-icon"><svg><use href="#i-map"/></svg></i>ایران</span></div></div></div></section>
 <section class="section" id="works"><div class="wrap"><div class="kicker">۰۲ / بازیگری و تصویر</div><h2 class="heading reveal">در قاب تصویر</h2><div class="works"><article class="work reveal"><small>حوزه فعالیت / ۰۱</small><h3>بازیگری و تئاتر</h3></article><article class="work reveal"><small>حوزه فعالیت / ۰۲</small><h3>بدلکاری اکشن</h3></article><article class="work reveal"><small>مجموعه تلویزیونی</small><h3>الگریتم</h3></article><article class="work reveal"><small>در حال تصویربرداری</small><h3>داش آکول</h3></article></div></div></section>
 <section class="section sports" id="sports"><div class="wrap"><div class="kicker">۰۳ / انضباط، قدرت، استمرار</div><h2 class="heading reveal">بدن، ابزار بیان است.</h2><div class="numbers"><div class="number reveal"><i class="ui-icon"><svg><use href="#i-trophy"/></svg></i><strong>۱۰</strong><span>سال کشتی آزاد</span></div><div class="number reveal"><i class="ui-icon"><svg><use href="#i-dumbbell"/></svg></i><strong>۷</strong><span>سال بدنسازی</span></div><div class="number reveal"><i class="ui-icon"><svg><use href="#i-karate"/></svg></i><strong>۳</strong><span>سال کیوکوشین</span></div><div class="number reveal"><i class="ui-icon"><svg><use href="#i-user"/></svg></i><strong>۳</strong><span>سال مربیگری بدنسازی</span></div></div></div></section>
