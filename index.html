@@ -264,6 +264,30 @@ body.modal-open{overflow:hidden}
 .hero:after{z-index:2;background:linear-gradient(to bottom,#11110f 0%,#11110f 36%,rgba(17,17,15,.94) 42%,rgba(17,17,15,.28) 54%,rgba(17,17,15,.06) 72%,rgba(17,17,15,.28) 100%)}
 }
 @media(max-width:420px){.hero{min-height:800px}.hero-copy{padding-top:92px}.hero h1{font-size:clamp(46px,11.8vw,56px)}.hero-desc{font-size:11px;max-width:100%}.hero-img{height:48%;width:108%;max-width:none}.hero-actions{gap:7px}.hero-btn{font-size:10px;padding:0 10px}}
+
+/* Mobile hero: start copy directly below navigation, no empty top space */
+@media(max-width:760px){
+.hero{min-height:780px;height:100svh;max-height:920px;align-items:flex-start}
+.hero .wrap{position:static;width:100%;margin:0;padding:0 7vw}
+.hero-copy{position:absolute;top:88px;right:7vw;left:7vw;width:auto;max-width:620px;margin:0;padding:0;text-align:right;z-index:4}
+.hero .eyebrow{margin:0 0 8px;font-size:10px}
+.hero h1{font-size:clamp(48px,12vw,64px);line-height:1.04;margin:0 0 9px}
+.hero .role{font-size:13px;line-height:1.65;margin:0 0 7px}
+.hero-desc{font-size:12px;line-height:1.75;max-width:100%;margin:0}
+.hero-actions{display:flex;flex-wrap:wrap;gap:9px;margin-top:13px}
+.hero-btn{min-height:43px;padding:0 12px;font-size:11px}
+.hero-img{position:absolute;top:auto;right:auto;left:50%;bottom:0;transform:translateX(-50%);width:100%;max-width:620px;height:54%;object-fit:contain;object-position:center bottom;opacity:1;z-index:1;mask-image:linear-gradient(to bottom,transparent 0%,rgba(0,0,0,.15) 8%,#000 22%,#000 100%)}
+.hero:after{z-index:2;background:linear-gradient(to bottom,#11110f 0%,rgba(17,17,15,.98) 34%,rgba(17,17,15,.82) 43%,rgba(17,17,15,.18) 58%,rgba(17,17,15,.04) 76%,rgba(17,17,15,.22) 100%)}
+}
+@media(max-width:420px){
+.hero{min-height:760px}
+.hero-copy{top:84px;right:6vw;left:6vw}
+.hero h1{font-size:clamp(46px,11.8vw,58px)}
+.hero-desc{font-size:11px;line-height:1.7}
+.hero-img{height:51%;width:108%;max-width:none}
+.hero-actions{gap:7px;margin-top:11px}
+.hero-btn{font-size:10px;padding:0 10px}
+}
 </style>
 </head>
 <body>
@@ -290,7 +314,7 @@ body.modal-open{overflow:hidden}
 <section class="section light" id="path" style="padding-top:0"><div class="wrap path"><div><div class="kicker">۰۵ / مسیر من</div><h2 class="heading reveal">ریشه‌ها و مسیر یادگیری</h2></div><div class="path-list reveal"><div class="path-item"><span>تاریخ تولد</span><span>۱ خرداد ۱۳۷۷</span></div><div class="path-item"><span>تحصیلات</span><span class="info-line"><i class="ui-icon"><svg><use href="#i-graduation"/></svg></i>کاردانی تربیت بدنی – دانشگاه آزاد، اسلامشهر</span></div><div class="path-item"><span>تحصیلات</span><span class="info-line"><i class="ui-icon"><svg><use href="#i-graduation"/></svg></i>دانشجوی مهندسی عمران – دانشگاه آزاد، تهران جنوب</span></div><div class="path-item"><span>زبان‌ها</span><span class="info-line"><i class="ui-icon"><svg><use href="#i-globe"/></svg></i>فارسی، انگلیسی، ترکی آذری و کردی</span></div></div></div></section>
 <section class="section" id="gallery"><div class="wrap"><div class="kicker">۰۶ / لحظه‌ها و قاب‌ها</div><h2 class="heading reveal">روایت در تصویر ادامه دارد.</h2><p class="gallery-note">ویدئوهای منتخب</p><div class="gallery-grid gallery-video-strip">
 <button class="gallery-video gallery-video-trigger reveal" type="button" data-video="https://cdn.imgurl.ir/uploads/j500735_.mp4" aria-label="پخش ویدئو اول">
-<video class="gallery-cover-video" src="https://cdn.imgurl.ir/uploads/j500735_.mp4" muted autoplay loop playsinline preload="metadata"></video><span class="video-play" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="m9 6 10 6-10 6z"/></svg></span><span class="video-caption"><span>۰۱ / ویدئو</span><strong>مشاهده ویدئو</strong></span>
+<video class="gallery-cover-video" src="https://cdn.imgurl.ir/uploads/j500735_.mp4" muted autoplay loop playsinline preload="metadata"></video><span class="video-play" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="m9 6 10 6-10 6z"/></svg></span><span class="video-caption"><span>۰۱ / ویدئو</span><strong>مشاهده در قاب</strong></span>
 </button>
 <button class="gallery-video gallery-video-trigger reveal" type="button" data-video="https://cdn.imgurl.ir/uploads/e090237_.mp4" aria-label="پخش ویدئو دوم">
 <video class="gallery-cover-video" src="https://cdn.imgurl.ir/uploads/e090237_.mp4" muted autoplay loop playsinline preload="metadata"></video><span class="video-play" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="m9 6 10 6-10 6z"/></svg></span><span class="video-caption"><span>۰۲ / ویدئو</span><strong>مشاهده ویدئو</strong></span>
