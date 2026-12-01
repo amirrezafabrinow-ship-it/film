@@ -183,6 +183,62 @@ body.modal-open{overflow:hidden}
   .hero-actions{gap:8px}
   .hero-btn{padding:0 11px;gap:10px;font-size:11px}
 }
+
+/* Mobile spacing: keep hero copy above the portrait */
+@media(max-width:760px){
+  .hero{align-items:flex-start}
+  .hero-img{
+    height:52%;
+    width:100%;
+    max-width:620px;
+    object-fit:contain;
+    object-position:center bottom;
+    opacity:.98;
+    mask-image:linear-gradient(to bottom,transparent 0%,rgba(0,0,0,.2) 12%,#000 34%,#000 100%);
+  }
+  .hero:after{
+    background:
+      linear-gradient(to bottom,
+        rgba(17,17,15,.88) 0%,
+        rgba(17,17,15,.78) 34%,
+        rgba(17,17,15,.24) 48%,
+        rgba(17,17,15,.04) 66%,
+        rgba(17,17,15,.35) 100%);
+  }
+  .hero-copy{
+    padding:clamp(112px,15vh,148px) 0 0;
+    margin:0;
+    text-align:right;
+    width:100%;
+    text-shadow:0 2px 18px rgba(0,0,0,.75);
+  }
+  .hero .eyebrow{margin-bottom:10px}
+  .hero h1{margin-bottom:12px}
+  .hero .role{margin-bottom:8px}
+  .hero-desc{max-width:330px}
+  .hero-actions{margin-top:16px}
+}
+@media(max-width:420px){
+  .hero{min-height:820px}
+  .hero-img{height:49%;width:112%;max-width:none}
+  .hero-copy{padding-top:clamp(104px,14vh,126px)}
+  .hero h1{font-size:clamp(48px,12.8vw,62px)}
+  .hero-desc{max-width:300px;font-size:12px;line-height:1.8}
+}
+/* Compact education labels and keep each study line readable on phones */
+@media(max-width:760px){
+  .path{grid-template-columns:1fr;gap:22px}
+  .path-item{align-items:flex-start;gap:12px;padding:15px 0;font-size:12px}
+  .path-item>span:first-child{flex:0 0 58px;font-size:11px}
+  .path-item .info-line{flex:1;display:flex;align-items:center;gap:7px;min-width:0;white-space:nowrap;font-size:11px;letter-spacing:-.025em}
+  .path-item .info-line .ui-icon{flex:0 0 15px;width:15px;height:15px}
+  .path-item .info-line svg{width:15px;height:15px}
+}
+@media(max-width:390px){
+  .path-item>span:first-child{flex-basis:50px}
+  .path-item .info-line{font-size:10px;letter-spacing:-.04em;gap:5px}
+  .path-item .info-line .ui-icon{flex-basis:13px;width:13px;height:13px}
+}
 </style>
 </head>
 <body>
